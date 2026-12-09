@@ -950,6 +950,7 @@ Google AI/ML Use Cases
 - Systems Design Crash Course for ML Engineers (https://towardsdatascience.com/systems-design-crash-course-for-ml-engineers-aafae1cf1890)
 - The System Design Primer (https://github.com/donnemartin/system-design-primer)
 - awesome-scalability (https://github.com/binhnguyennus/awesome-scalability)
+- Grokking System Design (https://github.com/design-gurus/grokking-system-design)
 - System Architecture (https://orrsella.gitbooks.io/soft-eng-interview-prep/content/topics/system-architecture.html)
 - Dynamo: Amazon’s Highly Available Key-value Store (https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 - System Design Series by Sanil Khurana (https://medium.com/@sanilkhurana7)
