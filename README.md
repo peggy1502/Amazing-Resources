@@ -1417,7 +1417,7 @@ Google AI/ML Use Cases
 - Meta Lingua: a lean, efficient, and easy-to-hack codebase to research LLMs (https://github.com/facebookresearch/lingua)
 - bolt.diy (Previously oTToDev) - Prompt, run, edit, and deploy full-stack web applications using any LLM you want! (https://github.com/stackblitz-labs/bolt.diy)
 - WebUI - Run AI Agent in your browser (https://github.com/browser-use/web-ui)
-- Free LLM API resources (https://github.com/cheahjs/free-llm-api-resources)
+- Free LLM API resources (https://github.com/mnfst/awesome-free-llm-apis)
 
   
 ## 🤖 Transformer / LLM Data Curator
