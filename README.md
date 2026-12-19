@@ -780,6 +780,7 @@ Google AI/ML Use Cases
 - Randomizing Very Large Datasets (https://towardsdatascience.com/randomizing-very-large-datasets-e2b14e507725)
 - https://data.gov.sg/datasets
 - EarthData - NASA Earth Observation Data (https://www.earthdata.nasa.gov/)
+- Health Vietnam Open Medical Knowledge Corpus & Clinical Tools - CC BY 4.0 15-language consumer health, nutrition, and maternal wellness knowledge dataset (CERN Zenodo DOI) with 16 free WHO/Asia-Pacific clinical calculators and zero-auth MCP server (https://doi.org/10.5281/zenodo.25181432) (https://github.com/healthvietnam/healthvietnam.com)
 
 
 ## 👍 Synthetic Data
